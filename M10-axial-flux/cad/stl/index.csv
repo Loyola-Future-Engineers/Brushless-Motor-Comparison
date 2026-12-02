@@ -1,0 +1,12 @@
+pid,file,kind,printable,qty,description
+P01,P01_axial_stator_ring_with_bearing_hub_and_m.stl,pla,yes,1,Axial stator ring with bearing hub and mounting tab
+S02,S02_tooth_core_iron_wire_bundle_steel_shoe.stl,steel,no,9,Tooth core: iron-wire bundle + steel shoe
+S01,S01_lower_pole_shoe_8_5_x_1_5_mm_steel_disc.stl,steel,no,9,Lower pole shoe 8.5 x 1.5 mm steel disc
+P02,P02_bobbin_coil_former.stl,pla,yes,9,Bobbin (coil former)
+W01,W01_coil_40_turns_28_awg.stl,copper,no,9,"Coil, 40 turns 28 AWG"
+P03,P03_magnet_carrier_ring_through_pockets.stl,pla,yes,2,Magnet carrier ring (through pockets)
+S03,S03_rotor_back_iron_disc_80_x_1_5_mm_mild_st.stl,steel,no,2,Rotor back-iron disc 80 x 1.5 mm mild steel
+P04,P04_rotor_hub_pla_glued_to_disc_and_shaft.stl,pla,yes,2,"Rotor hub (PLA, glued to disc and shaft)"
+M01,M01_n42_magnet_12_x_15_x_3_mm.stl,magnet,no,24,N42 magnet 12 x 15 x 3 mm
+B01,B01_6000_2rs_bearing_10_x_26_x_8.stl,bearing,no,2,6000-2RS bearing 10 x 26 x 8
+S04,S04_shaft_10_mm_steel_rod_47_mm.stl,steel,no,1,"Shaft 10 mm steel rod, 47 mm"

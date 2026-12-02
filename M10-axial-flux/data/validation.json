@@ -1,0 +1,140 @@
+{
+ "interference": {
+  "0.00": [],
+  "0.37": []
+ },
+ "meshes": [
+  {
+   "pid": "P01",
+   "name": "stator",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    90.0,
+    79.8,
+    16.5
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S02",
+   "name": "core0",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    16.5,
+    8.5,
+    8.5
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S01",
+   "name": "shoe0",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    8.5,
+    8.5,
+    1.5
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P02",
+   "name": "bobbin0",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    15.0,
+    8.9,
+    8.9
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "W01",
+   "name": "coil0",
+   "kind": "copper",
+   "watertight": true,
+   "extents": [
+    13.0,
+    7.9,
+    7.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P03",
+   "name": "carrier_hi",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    82.0,
+    81.8,
+    3.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "S03",
+   "name": "disc_hi",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    80.0,
+    79.8,
+    1.5
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P04",
+   "name": "rhub_hi",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    20.0,
+    19.9,
+    6.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "M01",
+   "name": "mag_hi0",
+   "kind": "magnet",
+   "watertight": true,
+   "extents": [
+    15.0,
+    12.0,
+    3.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "B01",
+   "name": "bearing_lo",
+   "kind": "bearing",
+   "watertight": true,
+   "extents": [
+    26.0,
+    25.9,
+    8.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S04",
+   "name": "shaft",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    47.0,
+    10.0,
+    10.0
+   ],
+   "fits_printer": null
+  }
+ ]
+}

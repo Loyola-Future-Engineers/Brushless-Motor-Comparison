@@ -1,0 +1,6 @@
+{
+ "Low-speed torque": "M06 12N16P (12 slots)",
+ "High efficiency": "M10 9N12P axial-flux (YASA)",
+ "Ease of manufacture": "M08 Solid steel cores",
+ "Educational value": "M01 Baseline 9N12P outrunner"
+}

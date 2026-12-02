@@ -1,0 +1,11 @@
+motor,changed,arch,slots_poles,turns,connection,core,gap_mm,Kv_rpm_per_V,Kt_mNm_per_A,R_line_ohm,Km,noload_rpm_11V,I0_11V,loaded_rpm_11V_5mNm,peak_eff_11V,iron_loss_3000rpm_W,I_cont_A,T_cont_500rpm_mNm,rpm_limit,rpm_limit_reason,cogging_periods,winding_factor,wire_m,mass_g,cost_cad,ease_score,edu_score
+M01-baseline-outrunner,(baseline),outrunner,9N12P,40,star,wire,1.0,341.5,27.96,1.492,22.89,3528,0.315,3438,0.619,1.66,1.44,32.7,6000,test-rig guard rating,36,0.866,9.3,282,22.71,6.6,5
+M02-20-turns,turns 40 -> 20,outrunner,9N12P,20,star,wire,1.0,683.0,13.98,0.839,15.26,6911,0.813,6712,0.56,1.66,1.8,19.5,5771,iron-loss heating,36,0.866,5.1,274,22.31,4.8,4
+M03-80-turns,turns 40 -> 80,outrunner,9N12P,80,star,wire,1.0,170.8,55.92,2.872,33.0,1780,0.13,1737,0.65,1.66,1.1,51.3,6000,test-rig guard rating,36,0.866,18.2,290,23.56,10.2,4
+M04-delta,winding connection star -> delta,outrunner,9N12P,40,delta,wire,1.0,591.5,16.14,0.531,22.16,6178,0.671,6082,0.653,1.66,2.43,31.7,6000,test-rig guard rating,36,0.866,9.3,282,22.71,6.6,4
+M05-9N8P,poles 12 -> 8,outrunner,9N8P,40,star,wire,1.0,683.3,13.98,1.492,11.44,6833,0.536,6477,0.529,0.93,1.5,15.1,6000,test-rig guard rating,72,0.945,9.3,265,21.43,6.6,3
+M06-12N16P,"slots 9 -> 12 (poles 12 -> 16, same slot/pole ratio)",outrunner,12N16P,40,star,wire,1.0,181.8,52.53,1.973,37.4,1890,0.205,1856,0.64,3.03,1.4,63.9,5349,iron-loss heating,48,0.866,12.4,312,25.2,8.1,3
+M07-2mm-gap,air gap 1.0 -> 2.0 mm,outrunner,9N12P,40,star,wire,2.0,360.3,26.51,1.492,21.7,3724,0.31,3624,0.621,1.46,1.45,30.9,6000,test-rig guard rating,36,0.866,9.3,279,22.59,6.6,3
+M08-solid-cores,cores 0.5 mm iron-wire bundle -> solid M5 bolt,outrunner,9N12P,40,star,bolt,1.0,282.5,33.8,1.492,27.67,2073,2.321,2022,0.158,28.36,0.27,21.0,647,iron-loss heating,36,0.866,9.3,284,19.82,4.6,5
+M09-inrunner,architecture outrunner -> inrunner,inrunner,9N12P,40,star,wire,1.63,338.6,28.2,1.492,23.09,3449,0.411,3361,0.577,2.51,1.06,27.1,3160,iron-loss heating,36,0.866,9.3,364,23.12,9.6,3
+M10-axial-flux,architecture radial -> axial (dual rotor),axial,9N12P,40,star,wire,1.0,332.8,28.69,1.492,23.49,3490,0.21,3404,0.675,0.86,1.48,33.7,6000,test-rig guard rating,36,0.866,9.3,357,25.040000000000003,9.6,4

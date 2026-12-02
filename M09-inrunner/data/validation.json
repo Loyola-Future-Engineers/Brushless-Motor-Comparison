@@ -1,0 +1,152 @@
+{
+ "interference": {
+  "0.00": [],
+  "0.37": []
+ },
+ "meshes": [
+  {
+   "pid": "S01",
+   "name": "yoke",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    88.9,
+    88.7,
+    25.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S02",
+   "name": "core0",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    19.5,
+    8.5,
+    8.5
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "H01",
+   "name": "nut0",
+   "kind": "hardware",
+   "watertight": true,
+   "extents": [
+    9.2,
+    8.0,
+    4.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P01",
+   "name": "bobbin0",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    12.1,
+    8.9,
+    8.9
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "W01",
+   "name": "coil0",
+   "kind": "copper",
+   "watertight": true,
+   "extents": [
+    10.1,
+    7.9,
+    7.9
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P03",
+   "name": "bell_lo",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    91.9,
+    91.6,
+    15.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "B01",
+   "name": "bearing_lo",
+   "kind": "bearing",
+   "watertight": true,
+   "extents": [
+    26.0,
+    25.9,
+    8.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S03",
+   "name": "rotor_hub",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    48.3,
+    48.2,
+    15.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "P02",
+   "name": "spider_lo",
+   "kind": "pla",
+   "watertight": true,
+   "extents": [
+    42.9,
+    42.8,
+    6.0
+   ],
+   "fits_printer": true
+  },
+  {
+   "pid": "M01",
+   "name": "mag0",
+   "kind": "magnet",
+   "watertight": true,
+   "extents": [
+    15.0,
+    12.0,
+    3.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "H02",
+   "name": "wrap",
+   "kind": "hardware",
+   "watertight": true,
+   "extents": [
+    56.5,
+    56.3,
+    15.0
+   ],
+   "fits_printer": null
+  },
+  {
+   "pid": "S04",
+   "name": "shaft",
+   "kind": "steel",
+   "watertight": true,
+   "extents": [
+    69.0,
+    10.0,
+    10.0
+   ],
+   "fits_printer": null
+  }
+ ]
+}

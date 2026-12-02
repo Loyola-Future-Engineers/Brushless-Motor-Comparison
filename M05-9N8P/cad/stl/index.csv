@@ -1,0 +1,12 @@
+pid,file,kind,printable,qty,description
+S01,S01_stator_yoke_tube_34_x_2_5_mm_low_carbon_.stl,steel,no,1,"Stator yoke tube 34 x 2.5 mm (low-carbon steel), tapped M5"
+P01,P01_stator_hub_with_two_bearing_pockets.stl,pla,yes,1,Stator hub with two bearing pockets
+S02,S02_tooth_core_0_5_mm_iron_wire_bundle_1_5_m.stl,steel,no,9,Tooth core: 0.5 mm iron-wire bundle + 1.5 mm steel shoe
+P02,P02_bobbin_coil_former.stl,pla,yes,9,Bobbin (coil former)
+W01,W01_coil_40_turns_28_awg.stl,copper,no,9,"Coil, 40 turns 28 AWG"
+P04,P04_mounting_plate_test_rig_pattern_70_mm.stl,pla,yes,1,Mounting plate (test-rig pattern 70 mm)
+P03,P03_rotor_bell_pla.stl,pla,yes,1,Rotor bell (PLA)
+S03,S03_rotor_back_iron_band_0_8_x_15_mm_mild_st.stl,steel,no,1,Rotor back-iron band 0.8 x 15 mm mild steel strip
+M01,M01_n42_magnet_12_x_15_x_3_mm.stl,magnet,no,8,N42 magnet 12 x 15 x 3 mm
+S04,S04_shaft_10_mm_steel_rod_59_mm.stl,steel,no,1,"Shaft 10 mm steel rod, 59 mm"
+B01,B01_6000_2rs_bearing_10_x_26_x_8.stl,bearing,no,2,6000-2RS bearing 10 x 26 x 8
