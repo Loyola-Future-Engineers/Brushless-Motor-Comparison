@@ -6,7 +6,7 @@ as CSV over USB serial. Wiring: [test-rig/wiring_diagram.png](../test-rig/wiring
 | Measurement | Sensor | Pin |
 |---|---|---|
 | Speed | A3144 Hall switch + one 3 mm magnet on the rotor (1 pulse/rev, `ppr` to change) | D2 (interrupt) |
-| Bus voltage, current | INA219 (0.1 ohm high-side shunt) | A4 SDA / A5 SCL |
+| Bus voltage, current | INA219 (0.1 Ω high-side shunt) | A4 SDA / A5 SCL |
 | Winding and ambient temperature | 2 x DS18B20 (one epoxied to a coil) | D4 (OneWire) |
 | Torque | 1 kg bar load cell + HX711 under a prony-brake arm | D5 DOUT, D6 SCK |
 | ESC throttle | servo pulse 1000-2000 us | D9 |
@@ -43,7 +43,7 @@ arduino-cli monitor -p /dev/ttyACM0 -c baudrate=115200 > run.csv
 ## Protections (all latch a FAULT and force the throttle to 1000 us)
 
 Guard lid opened, E-stop, speed above the limit, current above the limit, winding temperature above the limit (which
-can never be set above 50 C), and any running command left for more than 2 minutes. The throttle rises at most
+can never be set above 50 °C), and any running command left for more than 2 minutes. The throttle rises at most
 100 us/s and never above 1800 us.
 
 ## Calibration

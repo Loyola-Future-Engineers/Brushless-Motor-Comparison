@@ -55,7 +55,7 @@ bobbin on a bolt in a hand drill, turned slowly), 5-min epoxy, thin CA, Kapton t
 
 ## 6. Magnets
 
-N42 magnets 12 x 15 x 3 mm are strong. **Handle one at a time, slide them apart (never pull), and keep them away from
+N42 magnets 12 × 15 × 3 mm are strong. **Handle one at a time, slide them apart (never pull), and keep them away from
 phones, cards and pacemakers.** Two magnets jumping together can pinch skin hard and chip; wear glasses.
 
 * Mark the N face of every magnet with a pen (use a compass, or a reference magnet marked once).

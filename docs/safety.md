@@ -8,7 +8,7 @@ for high-speed operation. Run them only in the guarded rig, below each motor's s
 |---|---|---|
 | Magnet pinching / shattering | N42 magnets, rotor assembly | One at a time, slide apart, safety glasses, keep away from electronics and medical implants. An assembled rotor snaps onto steel without warning |
 | Flying parts | Rotor (magnets, PLA), brake arm | Polycarbonate guard with a lid interlock; speed limit with a safety factor of 3 on magnet retention; never stand in the rotor plane; magnets never retained by PLA alone |
-| Overheating, PLA softening | Windings, bobbins, hub, M08 solid cores | Winding thermometer; logger cuts out at <= 50 C; solid-core M08 limited to about 650 rpm continuous |
+| Overheating, PLA softening | Windings, bobbins, hub, M08 solid cores | Winding thermometer; logger cuts out at <= 50 °C; solid-core M08 limited to about 650 rpm continuous |
 | Electrical: battery short circuit | Li-ion / LiPo packs | 3 A fast fuse at the supply; prefer a current-limited bench supply; never leave a pack charging unattended; use a fire-safe bag |
 | ESC failure | Shorted windings | Check the coil insulation before every first run; current limit on the supply |
 | Burns | Soldering iron, hot glue, motors | Normal workshop care |

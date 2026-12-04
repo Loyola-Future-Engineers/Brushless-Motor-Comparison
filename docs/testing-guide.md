@@ -23,7 +23,7 @@ Tests run only in the **guarded rig** ([test-rig](../test-rig/README.md)) with t
    imprecise. The clean way is to measure the **back-EMF** directly. Spin the unpowered motor with a drill on the shaft
    extension, measure the AC line-to-line voltage and the rpm (logger Hall), and use:
    `Kv = rpm / (V_LL,rms x 1.35)`. The factor converts AC rms to the DC-equivalent six-step value.
-4. Compare with the README's Kv. Within +-20 % is good agreement for this magnetic-circuit model.
+4. Compare with the README's Kv. Within ±20 % is good agreement for this magnetic-circuit model.
 
 ## 2. No-load current and iron loss
 
@@ -42,7 +42,7 @@ draw several times more no-load current than M01. That is the eddy-current compa
 ## 4. Thermal test
 
 At the README's continuous current (load set with the brake), run until the winding temperature stops rising or
-reaches **45 C**, whichever comes first. The logger cuts out at the limit you set (never above 50 C). Compare with
+reaches **45 °C**, whichever comes first. The logger cuts out at the limit you set (never above 50 °C). Compare with
 `data/thermal_1500rpm.csv`.
 
 ## 5. Recording
